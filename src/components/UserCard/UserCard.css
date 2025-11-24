@@ -1,0 +1,10 @@
+.user-card {
+  border: none;    
+  height: 200px; 
+  width: 1000px; 
+}
+
+.user-card-values {
+  text-align: left;   
+}
+
